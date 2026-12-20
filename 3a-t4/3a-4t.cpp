@@ -25,4 +25,5 @@ int main() {
     cout << “Сумма “ << k << “ чисел равна: “ << sum_k << endl;
 
     return 0;
+
 }
